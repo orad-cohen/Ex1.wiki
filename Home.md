@@ -1,6 +1,6 @@
 Welcome to the Ex1 wiki!
 
-### Our project store Polynom and Monoms as complex functions, and draw them with as GUI.
+### Our project store Polynom and Monoms as complex functions, and draw them as GUI.
 ## Basic functionality:
 * Create complex functions composed of polynoms or monoms (see Polynom_able wiki below).
 * Calculate such function value.
