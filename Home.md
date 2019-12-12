@@ -2,11 +2,11 @@ Welcome to the Ex1 wiki!
 
 ### Our project store Polynom and Monoms as complex functions, and draw them with as GUI.
 ## Basic functionality:
-Create complex functions composed of polynoms or monoms (see Polynom_able wiki below).
-Initialized a complex function from string (Example:Div(Plus(-1.0x^4+2.4x^2+3.10,0.1x^5-1.2x^1+5.00),-1.0x^4+2.4x^2+3.10))
-Initialized multiple functions from a file, they need to be separated by a new line.
-Save the list of functions into a file.
-Draw all functions initialized, using parameters entered directly or form json file.
+* Create complex functions composed of polynoms or monoms (see Polynom_able wiki below).
+* Initialized a complex function from string (Example:Div(Plus(-1.0x^4+2.4x^2+3.10,0.1x^5-1.2x^1+5.00),-1.0x^4+2.4x^2+3.10))
+* Initialized multiple functions from a file, they need to be separated by a new line.
+* Save the list of functions into a file.
+* Draw all functions initialized, using parameters entered directly or form json file.
 Exmaple for uses are found in the test folder.
 
 
